@@ -4,7 +4,7 @@
 Fixes the Windows 10 issue where Doubao does not show system notifications and is missing from
 **Settings → System → Notifications & actions**.
 
-- 当前版本 / Current version：**V1.0.5**
+- 当前版本 / Current version：**V1.1.0**
 - 适用系统 / OS：Windows 10（1809 及以上，22H2 已验证；Windows 11 结构相同）/ Windows 10 (1809+, verified on 22H2; Windows 11 expected to work)
 - 语言 / Languages：简体中文 · 繁體中文 · English · Русский（跟随系统，可在设置里切换 / follows the system, switchable in Settings）
 
@@ -42,6 +42,34 @@ If Doubao is not found automatically, pick `Doubao.exe` in the dialog (usually i
 
 > 想自己看一眼系统通知总开关：点主界面的「一键打开系统通知设置」按钮。
 > To check the master switch yourself, use the "Open Windows notification settings" button.
+
+## 自动更新 / Auto-update
+
+程序顶部有一条更新提示条，打开几秒后会自己检查一次：
+
+- 有新版本时显示「检测到软件有更新，最新版本为：Vx.x.x」，点「立即更新」即可；
+  下载完会自动校验文件、换成新版本并重新打开，不用手动下载或重新安装。
+- 也可以随时点「检查是否有新版本」手动查一次；没有新版本时显示「已是最新版本 Vx.x.x」。
+- 检查更新失败只在条上写一句原因，不影响修复功能。
+
+The bar at the top of the window checks for updates a few seconds after launch:
+
+- When a newer version exists it says "An update is available — latest version: Vx.x.x";
+  click "Update now" and it downloads, verifies the file, swaps in the new build and reopens itself.
+- You can also click "Check for updates" at any time; with no newer version it says
+  "You are on the latest version Vx.x.x".
+- A failed check only shows one line of reason and never affects the repair function.
+
+## 更新日志 / Changelog
+
+**V1.1.0**
+- 新增：程序顶部更新提示条，自动检查新版本，一键下载并升级到新版本。
+- Added: update bar at the top of the window — checks for new versions and upgrades in one click.
+
+**V1.0.5**
+- 首个公开版本：一键修复豆包系统通知登记；四套界面语言；带「最后两步确认」提醒窗。
+- First public release: one-click repair of Doubao's notification registration, four UI languages,
+  and the "two final checks" reminder window.
 
 ## 说明 / Notes
 
